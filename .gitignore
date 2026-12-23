@@ -1,0 +1,5 @@
+# Private: personal settings and files. Never publish.
+backup/
+backup.new/
+
+*.log
